@@ -15,8 +15,8 @@ PDF export prints dark text on white.
 ## Fonts
 The theme loads nothing from the network. It uses these fonts if installed, and falls back otherwise:
 
-- Atkinson Hyperlegible Next (reading view and interface)
-- Atkinson Hyperlegible Mono (editor and code)
+- Atkinson Hyperlegible Mono (notes, in both editing and reading views, and code)
+- Atkinson Hyperlegible Next (interface and PDF export)
 - Share Tech Mono (headings)
 
 ## License

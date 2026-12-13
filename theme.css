@@ -41,7 +41,7 @@ body {
   --loot-text-scale: 1.1;
 
   --font-interface-theme: var(--loot-prose);
-  --font-text-theme: var(--loot-prose);
+  --font-text-theme: var(--loot-mono);
   --font-monospace-theme: var(--loot-mono);
 
   /* UI at 1.35x Obsidian's defaults (12, 13, 15, 20px) */
@@ -155,17 +155,13 @@ body {
   --table-header-border-color: #9aa3b27a;
 }
 
-/* ---- Text: scale, spacing, editor font ----------------------------- */
+/* ---- Text: scale and spacing --------------------------------------- */
 /* Obsidian owns --font-text-size (the slider), so scale where it is used. */
 .markdown-source-view.mod-cm6 .cm-scroller,
 .markdown-preview-view {
   font-size: calc(var(--font-text-size) * var(--loot-text-scale));
   line-height: 1.6;
   letter-spacing: 0.01em;
-}
-
-.markdown-source-view.mod-cm6 .cm-scroller {
-  font-family: var(--font-monospace);
 }
 
 .markdown-source-view,
@@ -212,6 +208,7 @@ body {
 @media print {
   body {
     --font-weight: 400;
+    --font-text-theme: var(--loot-prose);
   }
 
   body,
