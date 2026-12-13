@@ -93,6 +93,12 @@ body {
   body {
     --font-weight: 375;
   }
+
+  /* The variable alone doesn't change note text (checked in 1.15.1). */
+  .markdown-source-view.mod-cm6 .cm-scroller,
+  .markdown-preview-view {
+    font-weight: var(--font-weight);
+  }
 }
 
 /* ---- Dark colour scheme -------------------------------------------- */
