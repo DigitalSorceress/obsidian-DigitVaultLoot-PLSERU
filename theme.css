@@ -31,6 +31,18 @@ body {
   --loot-em: #d3dde8;
   --loot-link: #6fb7c9;
   --loot-link-hover: #d9b45a;
+
+  /* Syntax highlighting in print, on the #f2f2f2 code box */
+  --loot-print-code-comment: #595959;
+  --loot-print-code-function: #7a5200;
+  --loot-print-code-important: #8a4300;
+  --loot-print-code-keyword: #9c2466;
+  --loot-print-code-operator: #a12622;
+  --loot-print-code-property: #00606a;
+  --loot-print-code-punctuation: #333333;
+  --loot-print-code-string: #1e6b2a;
+  --loot-print-code-tag: #a12622;
+  --loot-print-code-value: #5b2da0;
 }
 
 /* ---- Fonts, sizes, weights ----------------------------------------- */
@@ -240,6 +252,16 @@ body {
 
     --code-background: #f2f2f2;
     --code-normal: #222222;
+    --code-comment: var(--loot-print-code-comment);
+    --code-function: var(--loot-print-code-function);
+    --code-important: var(--loot-print-code-important);
+    --code-keyword: var(--loot-print-code-keyword);
+    --code-operator: var(--loot-print-code-operator);
+    --code-property: var(--loot-print-code-property);
+    --code-punctuation: var(--loot-print-code-punctuation);
+    --code-string: var(--loot-print-code-string);
+    --code-tag: var(--loot-print-code-tag);
+    --code-value: var(--loot-print-code-value);
 
     --blockquote-color: #222222;
     --table-border-color: #888888;
