@@ -21,5 +21,8 @@ The theme loads nothing from the network. It uses these fonts if installed, and 
 - Atkinson Hyperlegible Next (interface and PDF export)
 - Share Tech Mono (headings)
 
+## AI disclosure
+Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colours and fonts, are mine. I use these themes daily.
+
 ## License
 MIT
