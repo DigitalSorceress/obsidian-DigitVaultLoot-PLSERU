@@ -2,10 +2,10 @@
 
 ![DigitVaultLoot-PLSERU](screenshot.png)
 
-A dark Obsidian theme on a cool slate grey, with heading colours inspired by loot-rarity colours.
+A dark Obsidian theme on a cool slate gray, with heading colors inspired by loot-rarity colors.
 PDF export prints dark text on white.
 
-| Heading | Rarity | Colour |
+| Heading | Rarity | Color |
 |---|---|---|
 | H1 | Pearlescent | `#00ffff` |
 | H2 | Legendary | `#f39a2b` |
@@ -22,7 +22,7 @@ The theme loads nothing from the network. It uses these fonts if installed, and 
 - Share Tech Mono (headings)
 
 ## AI disclosure
-Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colours and fonts, are mine. I use these themes daily.
+Claude Code was used to plan, organize, build and do initial testing of this theme. The theme itself, and the decisions on colors and fonts are mine. I use these themes daily.
 
 ## License
 MIT

@@ -1,4 +1,4 @@
-/* DigitVaultLoot-PLSERU 0.1.0
+/* DigitVaultLoot-PLSERU 0.1.1
    Generated from ObsidianThemesDigitLoot/src. Edit there, not here. */
 
 /* PLSERU: Pearlescent, Legendary, Seraph, Epic, Rare, Uncommon */
@@ -18,7 +18,7 @@ body {
   --loot-print-h6: #2a6e27;
 }
 
-/* ---- Shared colours ------------------------------------------------ */
+/* ---- Shared colors ------------------------------------------------ */
 body {
   --loot-bg: #26282c;
   --loot-bg-alt: #2c2f35;
@@ -113,7 +113,7 @@ body {
   }
 }
 
-/* ---- Dark colour scheme -------------------------------------------- */
+/* ---- Dark color scheme -------------------------------------------- */
 .theme-dark {
   --color-base-00: var(--loot-bg);
   --color-base-05: #292c30;
@@ -181,7 +181,7 @@ body {
   font-variant-ligatures: none;
 }
 
-/* ---- Behaviour ----------------------------------------------------- */
+/* ---- Behavior ----------------------------------------------------- */
 .markdown-source-view.mod-cm6 .cm-content > .cm-line.HyperMD-header:first-child {
   padding-top: 0;
 }
