@@ -1,5 +1,7 @@
 # DigitVaultLoot-PLSERU
 
+![DigitVaultLoot-PLSERU](screenshot.png)
+
 A dark Obsidian theme on a cool slate grey, with heading colours inspired by loot-rarity colours.
 PDF export prints dark text on white.
 
